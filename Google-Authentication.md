@@ -2,7 +2,7 @@ The Google Authentication plugin allows your users to login with their Google ac
 
 ![Sign in with Google](https://developers.google.com/identity/images/btn_google_signin_dark_normal_web.png)
 
-Note that the link between the local account and the Google account in made on the user's email address.
+Note that the link between the local account and the Google account is made on the user's email address.
 
 Don't forget to activate the friendly URLs in the Server Settings page.
 
